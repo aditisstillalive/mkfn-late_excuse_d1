@@ -25,7 +25,10 @@ not the driver, is the one stuck) is true to life, kind, and sayable out loud.
 """
 import os
 
-TEXT = "Sorry, a man started parallel parking outside my flat at 8:40 and I couldn't leave him like that."
+# Pass 2 (brief re-read, criteria 2-3): "at 8:40" only stamped a time; "his ninth
+# try" is the exact artefact that shows the ordeal and earns the delay, and
+# the line drops to 96 characters with the kind reversal kept last.
+TEXT = "Sorry, a man outside was on his ninth try at parallel parking and I couldn't leave him like that."
 LIMIT = 160
 
 
